@@ -1,0 +1,8 @@
+# PRD §7 own idea: emerging-issue alert on weekly counts of (aspect, negative) tickets.
+run_name: alerts_phobert_seg
+seed: 42
+source_run: runs/phobert_seg_thresholds_seed42   # probs + dev-tuned thresholds
+splits: [dev, test]       # not train: the model has seen it
+window: 8                 # weeks of history for the rolling mean / std (current week excluded)
+k_sigma: 2.0
+min_count: 3              # ignore spikes of 1-2 tickets when the history is ~0

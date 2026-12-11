@@ -1,0 +1,45 @@
+{
+  "tau": 0.6452,
+  "thresholds": {
+    "BATTERY": 0.4,
+    "CAMERA": 0.5,
+    "DESIGN": 0.35,
+    "FEATURES": 0.4,
+    "GENERAL": 0.6,
+    "PERFORMANCE": 0.45,
+    "PRICE": 0.55,
+    "SCREEN": 0.4,
+    "SER&ACC": 0.3,
+    "STORAGE": 0.25,
+    "NEG": 0.4
+  },
+  "dev": {
+    "n": 1112,
+    "auto_handled": 0.1906,
+    "human_queue": 0.8094,
+    "accuracy_auto": 0.9009,
+    "neg_missed_in_auto": 1,
+    "trigger_rate": {
+      "low_confidence": 0.8094,
+      "service_complaint": 0.098,
+      "no_aspect": 0.018
+    },
+    "keywords_hit": {}
+  },
+  "test": {
+    "n": 2224,
+    "auto_handled": 0.1915,
+    "human_queue": 0.8085,
+    "accuracy_auto": 0.9225,
+    "neg_missed_in_auto": 1,
+    "trigger_rate": {
+      "low_confidence": 0.8071,
+      "service_complaint": 0.1079,
+      "no_aspect": 0.0153,
+      "risk_keyword": 0.0009
+    },
+    "keywords_hit": {
+      "báo chí": 2
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# PRD §2.2 headline: confidence-gated automation. Choose tau on DEV, report on TEST.
+# Ticket confidence = min over the 11 labels of max(p, 1 - p) (the least certain label decides).
+run_name: coverage_phobert_seg
+seed: 42
+source_run: runs/phobert_seg_thresholds_seed42   # probs + the dev-tuned thresholds stored in its metrics.json
+data:
+  segmenter: vncorenlp
+confidence: label          # label (PRD §2.2 default) | routing
+target_accuracy: 0.90     # D5 (owner 2026-11-22): routing accuracy (teams AND priority correct) on the auto-handled share
+target_neg_recall: 0.95   # D5: NEG recall overall

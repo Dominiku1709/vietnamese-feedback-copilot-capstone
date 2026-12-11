@@ -1,0 +1,8 @@
+# PRD §5.3: policy retrieval. D4 = multilingual-e5-small. Owner OK'd numpy dot product instead of FAISS (25 chunks).
+run_name: retrieval_e5small
+seed: 42
+model: intfloat/multilingual-e5-small
+policies_dir: data/policies
+index_dir: artifacts/index          # git-ignored; rebuilt automatically when the policy files change
+eval: data/eval/retrieval_eval.jsonl
+ks: [1, 3, 5]

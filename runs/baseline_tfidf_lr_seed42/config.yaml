@@ -1,0 +1,12 @@
+run_name: baseline_tfidf_lr
+seed: 42
+data:
+  segmenter: none
+model:
+  ngram_range:
+  - 1
+  - 2
+  min_df: 2
+  C: 4.0
+  class_weight: null
+threshold: 0.5

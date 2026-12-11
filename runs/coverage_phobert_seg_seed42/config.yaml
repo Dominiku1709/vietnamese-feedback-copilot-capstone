@@ -1,0 +1,8 @@
+run_name: coverage_phobert_seg
+seed: 42
+source_run: runs/phobert_seg_thresholds_seed42
+data:
+  segmenter: vncorenlp
+confidence: label
+target_accuracy: 0.9
+target_neg_recall: 0.95

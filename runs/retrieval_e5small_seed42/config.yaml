@@ -1,0 +1,10 @@
+run_name: retrieval_e5small
+seed: 42
+model: intfloat/multilingual-e5-small
+policies_dir: data/policies
+index_dir: artifacts/index
+eval: data/eval/retrieval_eval.jsonl
+ks:
+- 1
+- 3
+- 5

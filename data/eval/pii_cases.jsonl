@@ -1,0 +1,20 @@
+{"text": "Gọi cho mình số 0912345678 nhé", "entities": [["PHONE", "0912345678"]]}
+{"text": "sdt 0912 345 678 ạ, máy lỗi loa", "entities": [["PHONE", "0912 345 678"]]}
+{"text": "Liên hệ +84 912.345.678 giúp em", "entities": [["PHONE", "+84 912.345.678"]]}
+{"text": "Gọi số bàn 028 3822 1234 không ai nghe", "entities": [["PHONE", "028 3822 1234"]]}
+{"text": "đt của tôi 0909 123 456, zalo cũng số này", "entities": [["PHONE", "0909 123 456"]]}
+{"text": "email mình là nguyen.van.a@gmail.com", "entities": [["EMAIL", "nguyen.van.a@gmail.com"]]}
+{"text": "gửi hóa đơn qua lan_tran99@yahoo.com.vn giúp", "entities": [["EMAIL", "lan_tran99@yahoo.com.vn"]]}
+{"text": "Mã đơn DH20231105 giao trễ 5 ngày", "entities": [["ID", "DH20231105"]]}
+{"text": "đơn hàng #88123456 chưa nhận được", "entities": [["ID", "88123456"]]}
+{"text": "CCCD 079123456789 của mình bị lộ", "entities": [["ID", "079123456789"]]}
+{"text": "IMEI 356789012345678 máy báo lỗi", "entities": [["ID", "356789012345678"]]}
+{"text": "Số tài khoản 0123456789012 để hoàn tiền", "entities": [["ID", "0123456789012"]]}
+{"text": "Anh Nguyễn Văn Hùng, sđt 0987.654.321, muốn đổi máy", "entities": [["NAME", "Nguyễn Văn Hùng"], ["PHONE", "0987.654.321"]]}
+{"text": "Bạn Lan ở chi nhánh Quận 7 tư vấn nhiệt tình", "entities": [["NAME", "Lan"]]}
+{"text": "Máy giá 8000000 đ mà lag quá", "entities": []}
+{"text": "Mua hôm 22/1 giá 10500k giờ giảm sâu quá", "entities": []}
+{"text": "chip snap 675, pin 5000mAh, màn 6.4 inch, bản 128GB", "entities": []}
+{"text": "Ra cửa hàng ngày 17-5-2020 nhân viên không cho đổi", "entities": []}
+{"text": "Đã gọi tổng đài 1800 1060 nhiều lần không ai bắt máy", "entities": []}
+{"text": "Mua giá 12000000đ trả góp 6 tháng", "entities": []}

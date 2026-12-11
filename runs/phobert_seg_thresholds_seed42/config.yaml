@@ -1,0 +1,9 @@
+run_name: phobert_seg_thresholds
+seed: 42
+source_run: runs/phobert_seg_seed42
+data:
+  segmenter: vncorenlp
+grid:
+- 0.1
+- 0.9
+- 0.05

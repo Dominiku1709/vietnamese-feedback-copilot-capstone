@@ -1,0 +1,8 @@
+# PRD §4.5 improvement / controlled experiment 2: per-label decision thresholds tuned on DEV, reported on TEST.
+# Same model and probabilities as source_run; the only change is threshold 0.5 -> tuned per label. No retraining.
+run_name: phobert_seg_thresholds
+seed: 42
+source_run: runs/phobert_seg_seed42
+data:
+  segmenter: vncorenlp     # must match source_run: *_probs.npy rows follow this split's row order
+grid: [0.10, 0.90, 0.05]   # start, stop (inclusive), step; per label, maximise dev F1

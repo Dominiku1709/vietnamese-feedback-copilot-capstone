@@ -1,0 +1,41 @@
+# docker compose up --build   ->  API http://localhost:8000/docs , demos http://localhost:7860 (agent inbox) and :7861 (model inspector)
+# Needs on the host: artifacts/phobert_seg_seed42 (Kaggle results.zip), data/raw (scripts/download_data.sh),
+# and Ollama with qwen2.5:7b-instruct for replies (triage works without it).
+services:
+  api:
+    build: .
+    image: vn-feedback-copilot
+    ports: ["8000:8000"]
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+      HF_HOME: /hf                       # e5-small is downloaded once into the hf-cache volume
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ./artifacts/phobert_seg_seed42:/app/artifacts/phobert_seg_seed42:ro
+      - ./logs:/app/logs
+      - hf-cache:/hf
+  demo:
+    image: vn-feedback-copilot           # built by the api service; never pulled
+    pull_policy: never
+    command: ["python", "-m", "src.demo"]
+    ports: ["7860:7860"]
+    environment:
+      API_URL: http://api:8000
+      GRADIO_SERVER_NAME: 0.0.0.0
+    volumes:
+      - ./data/raw:/app/data/raw:ro      # example comments, read at runtime
+    depends_on: [api]
+  demo-nlp:                              # model-inspector view of the same API (DEMO_MODE=nlp)
+    image: vn-feedback-copilot
+    pull_policy: never
+    command: ["python", "-m", "src.demo"]
+    ports: ["7861:7860"]
+    environment:
+      API_URL: http://api:8000
+      DEMO_MODE: nlp
+      GRADIO_SERVER_NAME: 0.0.0.0
+    volumes:
+      - ./data/raw:/app/data/raw:ro
+    depends_on: [api]
+volumes:
+  hf-cache: {}

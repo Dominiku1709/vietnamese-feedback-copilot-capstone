@@ -1,0 +1,20 @@
+{"text": "Máy mới mua 3 ngày mà pin tụt nhanh quá, sáng sạc đầy chiều đã hết", "aspects": ["BATTERY"], "relevant": ["pin-va-sac#1", "doi-tra#2"]}
+{"text": "Chơi liên quân được 20 phút là máy nóng ran, cầm không nổi", "aspects": ["PERFORMANCE"], "relevant": ["pin-va-sac#2"]}
+{"text": "Dùng được 8 tháng pin chai còn 75%, có được thay không shop", "aspects": ["BATTERY"], "relevant": ["bao-hanh#1"]}
+{"text": "Mua hôm trước hôm sau giảm 1 triệu, tiếc tiền ghê", "aspects": ["PRICE"], "relevant": ["gia-va-tra-gop#1"]}
+{"text": "Nhân viên tư vấn thái độ lồi lõm, hỏi mãi không thèm trả lời", "aspects": ["SER&ACC"], "relevant": ["khieu-nai#2"]}
+{"text": "Đặt online 1 tuần rồi vẫn chưa thấy giao, gọi không ai nghe", "aspects": ["SER&ACC"], "relevant": ["giao-hang#3"]}
+{"text": "Mở hộp ra thấy máy trầy xước, còn đăng nhập tài khoản người khác, chắc máy cũ", "aspects": ["SER&ACC"], "relevant": ["doi-tra#4"]}
+{"text": "Cập nhật phần mềm xong máy lag hẳn, vào game giật liên tục", "aspects": ["PERFORMANCE"], "relevant": ["phan-mem#2", "phan-mem#1"]}
+{"text": "Vân tay lúc nhận lúc không, rất bực mình", "aspects": ["FEATURES"], "relevant": ["phan-mem#3"]}
+{"text": "Sạc nhanh gì mà cắm cả tiếng mới được 30%", "aspects": ["BATTERY"], "relevant": ["pin-va-sac#3"]}
+{"text": "Muốn mua trả góp thì cần giấy tờ gì, bao lâu thì duyệt", "aspects": ["PRICE"], "relevant": ["gia-va-tra-gop#3"]}
+{"text": "Máy bị rè loa ngay tuần đầu, muốn đổi máy mới được không", "aspects": ["FEATURES"], "relevant": ["doi-tra#2"]}
+{"text": "Gửi bảo hành 3 tuần chưa trả máy, giờ không có máy để dùng", "aspects": ["SER&ACC"], "relevant": ["bao-hanh#2"]}
+{"text": "Lỡ làm rơi bể màn hình thì có được bảo hành không", "aspects": ["SCREEN"], "relevant": ["bao-hanh#3"]}
+{"text": "Không thích máy này nữa, trả lại lấy tiền được không", "aspects": ["GENERAL"], "relevant": ["doi-tra#3"]}
+{"text": "Mang máy đi sửa có sợ bị xem ảnh riêng tư không", "aspects": ["SER&ACC"], "relevant": ["bao-mat-du-lieu#2"]}
+{"text": "Khiếu nại 5 ngày rồi chưa ai trả lời, tôi sẽ báo hội bảo vệ người tiêu dùng", "aspects": ["SER&ACC"], "relevant": ["khieu-nai#3", "khieu-nai#1"]}
+{"text": "Mua máy được hứa tặng tai nghe mà mở hộp không thấy đâu", "aspects": ["SER&ACC"], "relevant": ["gia-va-tra-gop#2", "giao-hang#2"]}
+{"text": "Shop gửi tin nhắn quảng cáo suốt, làm sao để hủy", "aspects": ["SER&ACC"], "relevant": ["bao-mat-du-lieu#3"]}
+{"text": "Wifi chập chờn, bluetooth hay mất kết nối với tai nghe", "aspects": ["FEATURES"], "relevant": ["phan-mem#3"]}

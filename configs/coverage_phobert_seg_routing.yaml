@@ -1,0 +1,11 @@
+# Same as coverage_phobert_seg.yaml except `confidence`: routing-level certainty instead of the PRD's
+# min over 11 labels (owner decision 2026-11-22). Before = runs/coverage_phobert_seg_seed42.
+run_name: coverage_phobert_seg_routing
+seed: 42
+source_run: runs/phobert_seg_thresholds_seed42
+data:
+  segmenter: vncorenlp
+confidence: routing        # label (PRD §2.2 default) | routing
+compare_with: runs/coverage_phobert_seg_seed42
+target_accuracy: 0.90     # D5 (owner 2026-11-22)
+target_neg_recall: 0.95

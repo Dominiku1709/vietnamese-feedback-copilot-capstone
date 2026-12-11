@@ -1,0 +1,16 @@
+data/raw/
+data/processed/
+tools/
+artifacts/
+checkpoints/
+runs/**/model.joblib
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+logs/
+runs.zip
+results.zip
+# LibreOffice/Office lock files
+.~lock.*#
+~$*

@@ -1,0 +1,17 @@
+run_name: reply_dev_v4
+seed: 42
+ollama_url: http://localhost:11434
+model: qwen2.5:7b-instruct
+prompt_version: v4
+require_citation: negative_only
+options:
+  temperature: 0
+  seed: 42
+  num_ctx: 4096
+top_k: 5
+retrieval_config: configs/retrieval.yaml
+hitl_config: configs/hitl.yaml
+sample:
+  split: dev
+  n_negative: 6
+  n_other: 6

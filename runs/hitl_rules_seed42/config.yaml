@@ -1,0 +1,26 @@
+run_name: hitl_rules
+seed: 42
+source_run: runs/phobert_seg_thresholds_seed42
+tau_from: runs/coverage_phobert_seg_routing_seed42/coverage.json
+data:
+  segmenter: vncorenlp
+risk_keywords:
+- hoàn tiền
+- hoan tien
+- trả lại tiền
+- tra lai tien
+- bồi thường
+- boi thuong
+- khởi kiện
+- đi kiện
+- kiện ra tòa
+- tòa án
+- toà án
+- công an
+- cong an
+- luật sư
+- luat su
+- lừa đảo
+- lua dao
+- báo chí
+- bảo vệ người tiêu dùng

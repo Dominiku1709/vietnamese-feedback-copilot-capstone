@@ -1,0 +1,12 @@
+# PRD §5.4: grounded reply drafting with citations. D1 = local Ollama qwen2.5:7b-instruct.
+run_name: reply_dev_v3
+seed: 42
+ollama_url: http://localhost:11434
+model: qwen2.5:7b-instruct
+prompt_version: v3                  # v2 + fixed opening, masked labels are not ids
+require_citation: negative_only    # praise may get an uncited thank-you (owner to confirm vs FR-4.3)
+options: {temperature: 0, seed: 42, num_ctx: 4096}
+top_k: 5                                  # recall@5 = 0.975 (runs/retrieval_e5small_seed42)
+retrieval_config: configs/retrieval.yaml
+hitl_config: configs/hitl.yaml            # triage gate: thresholds + tau + keywords
+sample: {split: dev, n_negative: 6, n_other: 6}     # prompt comparison on DEV only

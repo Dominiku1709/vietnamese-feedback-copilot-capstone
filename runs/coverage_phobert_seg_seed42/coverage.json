@@ -1,0 +1,64 @@
+{
+  "source_run": "runs/phobert_seg_thresholds_seed42",
+  "thresholds": {
+    "BATTERY": 0.4,
+    "CAMERA": 0.5,
+    "DESIGN": 0.35,
+    "FEATURES": 0.4,
+    "GENERAL": 0.6,
+    "PERFORMANCE": 0.45,
+    "PRICE": 0.55,
+    "SCREEN": 0.4,
+    "SER&ACC": 0.3,
+    "STORAGE": 0.25,
+    "NEG": 0.4
+  },
+  "target_accuracy": 0.9,
+  "target_neg_recall": 0.95,
+  "confidence": "label",
+  "tau_chosen_on": "dev",
+  "dev": {
+    "tau": 0.8146,
+    "coverage": 0.1115,
+    "n_auto": 124,
+    "n_total": 1112,
+    "accuracy_auto": 0.9032,
+    "accuracy_human_share": 0.6721,
+    "neg_recall_model": 0.9597,
+    "neg_missed_in_auto": 1,
+    "neg_recall_with_human_review": 0.9983,
+    "no_gate": {
+      "tau": 0.0,
+      "coverage": 1.0,
+      "n_auto": 1112,
+      "n_total": 1112,
+      "accuracy_auto": 0.6978,
+      "accuracy_human_share": null,
+      "neg_recall_model": 0.9597,
+      "neg_missed_in_auto": 24,
+      "neg_recall_with_human_review": 0.9597
+    }
+  },
+  "test": {
+    "tau": 0.8146,
+    "coverage": 0.1201,
+    "n_auto": 267,
+    "n_total": 2224,
+    "accuracy_auto": 0.9101,
+    "accuracy_human_share": 0.653,
+    "neg_recall_model": 0.9533,
+    "neg_missed_in_auto": 3,
+    "neg_recall_with_human_review": 0.9976,
+    "no_gate": {
+      "tau": 0.0,
+      "coverage": 1.0,
+      "n_auto": 2224,
+      "n_total": 2224,
+      "accuracy_auto": 0.6839,
+      "accuracy_human_share": null,
+      "neg_recall_model": 0.9533,
+      "neg_missed_in_auto": 58,
+      "neg_recall_with_human_review": 0.9533
+    }
+  }
+}

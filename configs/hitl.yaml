@@ -1,0 +1,29 @@
+# PRD §5.5 human-in-the-loop rules. Gate values are read from committed runs, never copied here.
+run_name: hitl_rules
+seed: 42
+source_run: runs/phobert_seg_thresholds_seed42                         # probs + dev-tuned per-label thresholds
+tau_from: runs/coverage_phobert_seg_routing_seed42/coverage.json       # routing-confidence tau (dev, 90% target)
+data:
+  segmenter: vncorenlp
+# Whole-word, case-insensitive, on NFC text with "_" (segmenter) read as space.
+# No bare "kiện": it also matches "sự kiện" (event); unaccented "kien" would match "ý kiến" (opinion).
+risk_keywords:
+  - hoàn tiền
+  - hoan tien
+  - trả lại tiền
+  - tra lai tien
+  - bồi thường
+  - boi thuong
+  - khởi kiện
+  - đi kiện
+  - kiện ra tòa
+  - tòa án
+  - toà án
+  - công an
+  - cong an
+  - luật sư
+  - luat su
+  - lừa đảo
+  - lua dao
+  - báo chí
+  - bảo vệ người tiêu dùng

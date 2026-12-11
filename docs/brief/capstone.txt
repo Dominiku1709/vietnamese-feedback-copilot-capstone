@@ -1,0 +1,38 @@
+MỤC TIÊU
+Đây là bài tổng kết cả khóa, không chỉ một module. Bạn chọn một vấn đề có thật ở doanh nghiệp, tổ chức hoặc công việc của mình, rồi làm một sản phẩm AI hoàn chỉnh để người dùng thật có thể dùng. Bài được đánh giá theo hai câu hỏi. Thứ nhất, sản phẩm có giải quyết được vấn đề và có triển khai được trong thực tế không. Thứ hai, bạn có hiểu và giải thích được từng lựa chọn kỹ thuật phía sau không. Điểm số mô hình chỉ là một phần nhỏ.
+
+CHỌN ĐỀ TÀI
+Ưu tiên bài toán lấy từ chính nơi bạn làm việc hoặc một ngành bạn hiểu rõ. Sản phẩm nên kết hợp ít nhất 2 mảng đã học (Computer Vision, NLP, LLM/RAG/Agent, Reinforcement Learning, Explainable AI/Responsible AI). Một vài hướng tham khảo:
+
+- Xử lý chứng từ tự động: đọc hóa đơn hoặc hợp đồng từ ảnh/PDF, trích xuất trường thông tin, kiểm tra theo quy định, sau đó trả lời câu hỏi dựa trên tài liệu
+- Trợ lý nội bộ: chatbot RAG trên quy trình, chính sách, tài liệu kỹ thuật của công ty, có trích dẫn nguồn và phân quyền truy cập
+- Chăm sóc khách hàng: phân loại và định tuyến ticket hoặc review, gợi ý câu trả lời, phát hiện khách hàng có nguy cơ rời bỏ
+- Sản xuất, kho vận: phát hiện lỗi sản phẩm hoặc đếm hàng qua camera, kèm báo cáo và cảnh báo sinh tự động
+- Tối ưu ra quyết định: định giá, phân bổ tồn kho, gợi ý sản phẩm, so sánh RL,
+- Hoặc đề tài khác tự đề xuất, miễn có tính thực tế, có dữ liệu thật (hoặc dữ liệu công khai mô phỏng sát thực tế) và làm xong được trong thời gian cho phép
+
+Nếu dữ liệu công ty là dữ liệu nhạy cảm, hãy ẩn danh hoặc tạo bộ dữ liệu giả lập có cùng cấu trúc. Không đưa dữ liệu thật của khách hàng lên repo công khai.
+
+YÊU CẦU CHÍNH
+1. Bài toán doanh nghiệp. Trình bày ai đang gặp vấn đề, hiện họ xử lý thế nào và tốn bao nhiêu (thời gian, chi phí, tỷ lệ lỗi). Nêu metric kỹ thuật và metric kinh doanh, cùng cách hai loại này liên quan với nhau. Mức nào thì coi là "đủ tốt để dùng"?
+2. Dữ liệu. Trình bày nguồn, số lượng, cách chia tập, chất lượng nhãn và mức mất cân bằng. Nêu rủi ro về quyền riêng tư và thiên lệch, cùng cách bạn xử lý.
+3. Giải pháp và kiến trúc. Vẽ sơ đồ toàn hệ thống. Với mỗi thành phần, cho biết bạn tự huấn luyện, fine-tune hay dùng LLM/API, và vì sao. Phải có một baseline đơn giản (luật, mô hình cổ điển hoặc cách làm hiện tại) để so sánh, kèm ít nhất một thí nghiệm có kiểm soát: chỉ đổi một biến, cố định seed, ghi log thật.
+4. Đánh giá và phân tích lỗi. Chọn metric đúng với từng thành phần, đồng thời đánh giá cả pipeline từ đầu đến cuối. Chỉ ra các ca sai cụ thể và tìm pattern lặp lại. Dùng công cụ giải thích phù hợp để hiểu vì sao mô hình sai.
+5. Cải tiến. Từ lỗi tìm được, thử ít nhất một hướng cải thiện và so sánh trước/sau bằng số liệu thật.
+6. Responsible AI (Optional). Đánh giá ít nhất một trong các khía cạnh: fairness giữa các nhóm, hallucination, bảo vệ dữ liệu cá nhân, hoặc khả năng giải thích cho người dùng cuối. Nêu rõ khi nào hệ thống phải chuyển cho con người xử lý (human-in-the-loop).
+7. Triển khai và vận hành. Đóng gói thành API kèm web demo chạy thật. Đo latency và ước tính chi phí mỗi request hoặc chi phí hằng tháng. Thử ít nhất một kỹ thuật tối ưu (ONNX, quantization, cache, batching, chọn model nhỏ hơn...). Đề xuất cách giám sát khi chạy thật: theo dõi gì, cảnh báo khi nào, xử lý data drift ra sao. Docker, CI, dashboard giám sát, tự host LLM là điểm cộng.
+8. Phần tự nghĩ thêm. Đưa ra ít nhất một ý tưởng của riêng bạn, không có sẵn trong bài giảng. Kèm theo đó là kế hoạch tiếp theo: muốn đưa sản phẩm vào dùng thật thì còn thiếu gì?
+
+SẢN PHẨM NỘP
+GitHub repository công khai, gồm:
+- Toàn bộ code: xử lý dữ liệu, huấn luyện hoặc pipeline LLM, đánh giá, API, web demo
+- README hướng dẫn chạy lại từ đầu
+- Sơ đồ kiến trúc hệ thống và luồng xử lý end-to-end
+- Tài liệu trình bày cố gắng đủ 8 mục trên
+- Slide tóm tắt (dựng bằng HTML với sự hỗ trợ của AI cũng được)
+
+Video 8-12 phút nộp trên Google Classroom, trình bày như đang đề xuất sản phẩm với lãnh đạo doanh nghiệp: vấn đề, giải pháp, kết quả, giới hạn và rủi ro, sau đó demo chạy thật. Dán kèm link GitHub.
+
+LƯU Ý
+Không cần dùng model lớn nhất hay ghép thật nhiều công nghệ. Một hệ thống nhỏ, chạy ổn định, đo đạc trung thực và biết rõ điểm yếu của mình được đánh giá cao hơn một demo hào nhoáng nhưng không giải thích được. Bài cuối khóa nên trả lời được câu hỏi: nếu ngày mai được giao một bài toán AI thật ở công ty, bạn có tự đi được từ đầu đến cuối không?
+Đây là yêu cầu nhiều và khó, các bạn cố gắng làm đi qua hết là được thì tốt, không thì hiểu cả bức tranh rộng thì cũng được nhé. Đừng thấy dài mà sợ nhé. Chúc các bạn hoàn thiện tốt!

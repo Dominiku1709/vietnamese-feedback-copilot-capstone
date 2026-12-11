@@ -1,0 +1,9 @@
+run_name: coverage_phobert_seg_routing
+seed: 42
+source_run: runs/phobert_seg_thresholds_seed42
+data:
+  segmenter: vncorenlp
+confidence: routing
+compare_with: runs/coverage_phobert_seg_seed42
+target_accuracy: 0.9
+target_neg_recall: 0.95

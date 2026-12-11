@@ -1,0 +1,45 @@
+{
+  "model": "qwen2.5:7b-instruct",
+  "n": 20,
+  "sample_test_idx": [
+    184,
+    188,
+    203,
+    424,
+    436,
+    832,
+    912,
+    943,
+    958,
+    1011,
+    1120,
+    1221,
+    1389,
+    1474,
+    1580,
+    1700,
+    1729,
+    1802,
+    1918,
+    2036
+  ],
+  "guardrail_pass_rate": 0.95,
+  "guardrail_failures": {
+    "citation_not_retrieved": 1
+  },
+  "llm_needs_human_rate": 0.0,
+  "needs_human_rate": 0.75,
+  "mean_citations": 1.9,
+  "mean_citations_by_priority": {
+    "High": 1.9,
+    "Normal": 1.9
+  },
+  "salutation_ok_rate": 0.9,
+  "latency_s": {
+    "p50": 10.05,
+    "p95": 16.52
+  },
+  "max_prompt_tokens": 1383,
+  "num_ctx": 4096,
+  "note": "latency = first (uncached) call on the owner's RTX 4050 6 GB laptop"
+}

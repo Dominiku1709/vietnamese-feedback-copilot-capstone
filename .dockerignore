@@ -1,0 +1,10 @@
+.git
+*.zip
+artifacts/
+data/raw/
+data/processed/
+logs/
+tools/
+notebooks/
+**/__pycache__
+.pytest_cache

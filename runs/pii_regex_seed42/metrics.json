@@ -1,0 +1,32 @@
+{
+  "n_cases": 20,
+  "n_entities": 15,
+  "precision": 1.0,
+  "recall": 0.8667,
+  "recall_by_type": {
+    "EMAIL": "2/2",
+    "ID": "5/5",
+    "NAME": "0/2",
+    "PHONE": "6/6"
+  },
+  "failures": [
+    {
+      "missed": "Nguyễn Văn Hùng",
+      "type": "NAME",
+      "text": "Anh Nguyễn Văn Hùng, sđt 0987.654.321, muốn đổi máy"
+    },
+    {
+      "missed": "Lan",
+      "type": "NAME",
+      "text": "Bạn Lan ở chi nhánh Quận 7 tư vấn nhiệt tình"
+    }
+  ],
+  "dataset_scan_counts": {
+    "train": {
+      "PHONE": 3,
+      "ID": 1
+    },
+    "dev": {},
+    "test": {}
+  }
+}

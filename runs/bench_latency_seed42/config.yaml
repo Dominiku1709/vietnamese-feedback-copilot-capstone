@@ -1,0 +1,11 @@
+run_name: bench_latency
+seed: 42
+serve_config: configs/serve.yaml
+warmup: 20
+timed: 200
+batch_sizes:
+- 1
+- 16
+threads:
+- 0
+- 2

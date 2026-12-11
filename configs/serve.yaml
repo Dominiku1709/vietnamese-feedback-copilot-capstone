@@ -1,0 +1,10 @@
+# PRD §5.6 serving config (not an experiment). Gate values come from hitl_config -> committed runs.
+model_dir: artifacts/phobert_seg_seed42        # from results.zip, Kaggle run at 34c4213 (git-ignored)
+model_version: phobert_seg_seed42@34c4213+dev-thresholds
+segmenter: vncorenlp                           # D2; must match training (checked: 300/300 identical to Kaggle)
+max_length: 256
+max_chars: 2000
+cache_size: 2048                               # triage LRU cache, keyed by normalised text
+hitl_config: configs/hitl.yaml
+reply_config: configs/reply.yaml
+log_path: logs/requests.jsonl                  # masked text only (git-ignored)

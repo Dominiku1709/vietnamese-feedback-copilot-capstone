@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vietnamese Feedback Copilot</title>
+<style>
+:root{
+  --bg:#f4f1ea; --paper:#fffdf8; --ink:#1d2321; --muted:#5d6763; --line:#d9d3c7;
+  --accent:#0f6e5a; --accent-soft:#dcefe8; --warn:#b4532a; --warn-soft:#f7e4da; --bar:#9fb8b0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2a302e;font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+#stage{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden}
+#deck{width:1280px;height:720px;position:relative;transform-origin:center}
+section{position:absolute;inset:0;background:var(--paper);padding:64px 80px 56px;display:none;flex-direction:column;gap:28px}
+section.on{display:flex}
+h1{font-size:60px;line-height:1.05;letter-spacing:-.02em}
+h2{font-size:40px;letter-spacing:-.01em}
+.kicker{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+p,li{font-size:24px;line-height:1.45}
+ul{padding-left:1.1em;display:grid;gap:10px}
+.muted{color:var(--muted)}
+.src{position:absolute;left:80px;right:80px;bottom:22px;font-size:13px;color:var(--muted);font-family:Consolas,ui-monospace,monospace}
+.num{position:absolute;right:32px;top:24px;font-size:14px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px 24px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p,.card li{font-size:19px}
+.big{font-size:96px;font-weight:700;line-height:1;color:var(--accent);letter-spacing:-.03em}
+.big.warn{color:var(--warn)}
+.label{font-size:19px;color:var(--muted);margin-top:8px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:stretch}
+.step{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px;position:relative}
+.step b{display:block;font-size:20px;margin-bottom:6px}
+.step span{font-size:16px;color:var(--muted);line-height:1.4;display:block}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:50%;transform:translate(50%,-50%);color:var(--accent);font-size:22px}
+.split{display:grid;grid-template-columns:19.3fr 80.7fr;height:64px;border-radius:8px;overflow:hidden;font-size:20px;font-weight:600}
+.split div{display:flex;align-items:center;padding:0 16px}
+.split .a{background:var(--accent);color:#fff}
+.split .h{background:var(--accent-soft);color:var(--accent)}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:330px 1fr 70px;align-items:center;gap:14px;font-size:19px}
+.bar i{display:block;height:26px;background:var(--bar);border-radius:4px}
+.bar.best i{background:var(--accent)}
+.bar em{font-style:normal;font-variant-numeric:tabular-nums;text-align:right}
+table{border-collapse:collapse;width:100%;font-size:20px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+td.n{font-variant-numeric:tabular-nums}
+.up{color:var(--accent);font-weight:600}
+.tag{display:inline-block;font-size:14px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--warn-soft);color:var(--warn);letter-spacing:.04em}
+.title{justify-content:center;background:linear-gradient(135deg,var(--paper) 55%,var(--accent-soft))}
+.title p{font-size:28px;max-width:860px}
+img.fig{max-width:100%;max-height:330px;border:1px solid var(--line);border-radius:8px;background:#fff}
+#hint{position:fixed;bottom:10px;right:14px;font:12px system-ui;color:#b9c2bf}
+@media print{
+  @page{size:1280px 720px;margin:0}
+  html,body{background:#fff}
+  #stage{position:static;display:block}
+  #deck{transform:none!important;width:auto;height:auto}
+  section{display:flex!important;position:relative;width:1280px;height:720px;page-break-after:always}
+  #hint{display:none}
+}
+</style>
+</head>
+<body>
+<div id="stage"><main id="deck" aria-live="polite">
+
+<!-- 1 -->
+<section class="title">
+  <div class="kicker">Course final project · AI product</div>
+  <h1>Vietnamese Feedback Copilot</h1>
+  <p class="muted">Sorts customer feedback to the right team, flags what is urgent, and drafts a policy-grounded reply,
+  while sending the hard cases to a person.</p>
+  <p style="font-size:20px">Tran Hoang Phuc</p>
+  <p style="font-size:20px"><a href="https://github.com/Dominiku1709/vietnamese-feedback-copilot-capstone" style="color:var(--accent)">github.com/Dominiku1709/vietnamese-feedback-copilot-capstone</a></p>
+</section>
+
+<!-- 2 -->
+<section>
+  <div class="kicker">The problem</div>
+  <h2>Every comment is read, routed and answered by hand</h2>
+  <div class="grid3">
+    <div class="card"><h3>Read and route</h3><p>Tech support, logistics, sales or product team? Often more than one.</p></div>
+    <div class="card"><h3>Judge urgency</h3><p>An angry customer missed in the queue is the expensive mistake.</p></div>
+    <div class="card"><h3>Type a reply</h3><p>Consistent with return, warranty and shipping policy, in polite Vietnamese.</p></div>
+  </div>
+  <div class="card" style="background:var(--warn-soft);border-color:transparent">
+    <p style="font-size:20px"><span class="tag">ASSUMPTION</span>&nbsp; 10,000 comments a month × 1.5 min manual triage
+    = <b>250 agent-hours a month</b> spent only on sorting. No real company data was available.</p>
+  </div>
+  <div class="src">PRD.md §1.2 (assumed inputs)</div>
+</section>
+
+<!-- 3 -->
+<section>
+  <div class="kicker">How it works</div>
+  <h2>One comment in, a decision and a draft out</h2>
+  <div class="flow">
+    <div class="step"><b>1 · Clean</b><span>Normalise the text and split it into Vietnamese words</span></div>
+    <div class="step"><b>2 · Classify</b><span>Fine-tuned PhoBERT finds 10 aspects + "anything negative"</span></div>
+    <div class="step"><b>3 · Route</b><span>Rules map aspects to teams; negative → High priority</span></div>
+    <div class="step"><b>4 · Gate</b><span>Confident → auto-handle. Unsure or risky → human, with the reason</span></div>
+    <div class="step"><b>5 · Draft</b><span>Mask personal data, find the matching policy, local LLM writes a reply that must cite it</span></div>
+  </div>
+  <ul style="margin-top:8px">
+    <li>Trained on 11,122 real Vietnamese smartphone reviews (UIT-ViSFD)</li>
+    <li>Runs on a CPU in one Docker container; the LLM runs locally, so no customer text leaves the machine</li>
+  </ul>
+  <div class="src">docs/architecture.md</div>
+</section>
+
+<!-- 4 -->
+<section>
+  <div class="kicker">Headline result · test set</div>
+  <h2>One in five comments handled with no human, at 92% accuracy</h2>
+  <div class="grid3">
+    <div><div class="big">19.3%</div><div class="label">auto-handled<br>(429 of 2,224)</div></div>
+    <div><div class="big">92.1%</div><div class="label">of those routed and prioritised fully correctly</div></div>
+    <div><div class="big">1</div><div class="label">negative comment auto-handled without a person seeing it</div></div>
+  </div>
+  <div class="split" role="img" aria-label="19.3 percent auto-handled, 80.7 percent to human queue">
+    <div class="a">19.3% auto</div><div class="h">80.7% to an agent, pre-sorted, with reasons and a draft</div>
+  </div>
+  <p class="muted" style="font-size:20px">Without the gate the model is fully right on only 68.4% of comments, which nobody would let run alone.
+  The gate setting was chosen on separate dev data, then applied once to test.</p>
+  <div class="src">runs/coverage_phobert_seg_routing_seed42/coverage.json · runs/summary.md</div>
+</section>
+
+<!-- 5 -->
+<section>
+  <div class="kicker">Model choice</div>
+  <h2>A fine-tuned Vietnamese model beats the classic baseline</h2>
+  <div>
+    <p style="font-size:19px;margin-bottom:14px" class="muted">Comments fully correct (team + priority), test set</p>
+    <div class="bars">
+      <div class="bar"><span>TF-IDF + logistic regression</span><i style="width:57.6%"></i><em>57.6%</em></div>
+      <div class="bar"><span>PhoBERT, no word segmentation</span><i style="width:62.4%"></i><em>62.4%</em></div>
+      <div class="bar"><span>PhoBERT + VnCoreNLP segmentation</span><i style="width:67.4%"></i><em>67.4%</em></div>
+      <div class="bar best"><span>+ thresholds tuned per label</span><i style="width:68.4%"></i><em>68.4%</em></div>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>Controlled experiment</h3><p>Only word segmentation changed: +2.2 points aspect F1 (0.874 → 0.896).
+    Worth the Java dependency.</p></div>
+    <div class="card"><h3>Not everything improves</h3><p>STORAGE (1% of data) is never learned by PhoBERT; the simple
+    baseline does better on it.</p></div>
+  </div>
+  <div class="src">runs/summary.md · runs/*/test_per_label.csv · one seed per run</div>
+</section>
+
+<!-- 6 -->
+<section>
+  <div class="kicker">Improvement</div>
+  <h2>Tuning one threshold per label catches more problems</h2>
+  <table>
+    <thead><tr><th>Test set</th><th>Before (0.5 for all)</th><th>After (tuned on dev)</th></tr></thead>
+    <tbody>
+      <tr><td>Negative comments caught (NEG recall)</td><td class="n">93.2%</td><td class="n up">95.3%</td></tr>
+      <tr><td>Service complaints caught (SER&amp;ACC recall)</td><td class="n">74.0%</td><td class="n up">83.5%</td></tr>
+      <tr><td>Design mentions caught (DESIGN recall)</td><td class="n">75.4%</td><td class="n up">82.4%</td></tr>
+      <tr><td>Aspect macro-F1</td><td class="n">0.794</td><td class="n up">0.804</td></tr>
+    </tbody>
+  </table>
+  <p class="muted" style="font-size:20px">No retraining, no extra cost. The gain is mostly in catching angry customers and service
+  complaints, the two things that matter most for routing.</p>
+  <div class="src">runs/phobert_seg_thresholds_seed42/metrics.json · runs/phobert_seg*_seed42/test_per_label.csv</div>
+</section>
+
+<!-- 7 -->
+<section>
+  <div class="kicker">Reply drafts</div>
+  <h2>Drafts must cite the shop's own policy</h2>
+  <div class="grid2">
+    <div>
+      <ul>
+        <li>8 policy documents for a <b>fictional</b> shop, PhoneHub VN</li>
+        <li>Search finds <b>95%</b> of the relevant policy sections in its top 5</li>
+        <li>The LLM may not promise refunds, compensation or dates</li>
+        <li>A draft citing nothing, or citing text it was not given, goes to a person</li>
+      </ul>
+    </div>
+    <table>
+      <thead><tr><th>20 test comments</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>Pass the citation check</td><td class="n">95%</td></tr>
+        <tr><td>Correct polite greeting</td><td class="n">100%</td></tr>
+        <tr><td>Leaked masked data</td><td class="n">0</td></tr>
+        <tr><td>Time per draft (median)</td><td class="n">6.0 s</td></tr>
+        <tr><td>Every claim supported (hand check)</td><td class="n">10 / 20</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="src">runs/retrieval_e5small_seed42/metrics.json · runs/reply_qwen25_7b_v4_seed42/metrics.json · review.csv (same folder)</div>
+</section>
+
+<!-- 8 -->
+<section>
+  <div class="kicker">Responsible AI</div>
+  <h2>Built to hand over, not to take over</h2>
+  <div class="grid3">
+    <div class="card"><h3>Human in the loop</h3><p>Low confidence, service complaints, legal or press threats and
+    off-topic comments always go to a person. The agent sees <i>why</i>.</p></div>
+    <div class="card"><h3>Privacy</h3><p>Phone, e-mail and ID numbers masked before logging or the LLM:
+    precision 1.00, recall 0.87. <b>Names are not masked yet.</b></p></div>
+    <div class="card"><h3>Fairness check</h3><p>1-star and long comments are routed wrong more often
+    (40% vs 29% for 5-star). Angry customers need the human path most.</p></div>
+  </div>
+  <div class="src">runs/hitl_rules_seed42/metrics.json · runs/pii_regex_seed42/metrics.json · runs/phobert_seg_thresholds_seed42/test_error_summary.json</div>
+</section>
+
+<!-- 9 -->
+<section>
+  <div class="kicker">Running it</div>
+  <h2>Fast and cheap enough for a small CPU server</h2>
+  <div class="grid3">
+    <div><div class="big">139<span style="font-size:40px"> ms</span></div><div class="label">95th-percentile triage time on 2 CPU threads (target: under 300 ms)</div></div>
+    <div><div class="big">0 ₫</div><div class="label">API fees: the reply model runs locally (hardware cost not priced)</div></div>
+    <div><div class="big">1</div><div class="label">command to start API + demo: <code>docker compose up</code></div></div>
+  </div>
+  <div class="card" style="background:var(--warn-soft);border-color:transparent">
+    <p style="font-size:20px"><span class="tag">ASSUMPTION</span>&nbsp; At 10,000 comments a month, the measured 19.3% auto-handled
+    share saves about <b>48 agent-hours a month</b> of triage alone. Time saved by drafts was not measured.</p>
+  </div>
+  <div class="src">runs/bench_latency_seed42/metrics.json (Intel i7-13620H) · docs/report.md §1, §7.3</div>
+</section>
+
+<!-- 10 -->
+<section>
+  <div class="kicker">Own idea</div>
+  <h2>Early warning when complaints about one aspect spike</h2>
+  <div class="grid2">
+    <div>
+      <ul>
+        <li>Count negative mentions per aspect per week</li>
+        <li>Alert when a week beats the previous 8 weeks' average by 2 standard deviations</li>
+        <li>Driven by the model: matches the alerts from true labels with <b>68% precision, 67% recall</b></li>
+        <li class="muted">Example use: a battery problem after a software update, caught before the returns wave</li>
+      </ul>
+    </div>
+    <img class="fig" src="../../runs/alerts_phobert_seg_seed42/alerts_timeline.png" alt="Weekly negative mentions per aspect with alert weeks marked">
+  </div>
+  <div class="src">runs/alerts_phobert_seg_seed42/metrics.json</div>
+</section>
+
+<!-- 11 -->
+<section>
+  <div class="kicker">Limits and risks</div>
+  <h2>What this does not prove yet</h2>
+  <ul>
+    <li><b>Reviews are not tickets.</b> Real tickets have refunds, order numbers and legal threats that this data barely contains.</li>
+    <li><b>Most work still goes to people</b> (81%). The value is pre-sorting and drafting, not replacing agents.</li>
+    <li><b>Labels are noisy:</b> in a hand check, 15 of 25 errors were label noise or a vague category, only 4 clear model mistakes</li>
+    <li><b>Only half the drafts are fully correct</b> (10 of 20, hand check): citing a policy is not the same as stating it right. An agent reads every draft. Names and addresses are not masked.</li>
+    <li>One training seed; differences under ~1 point are not established.</li>
+  </ul>
+  <div class="src">docs/report.md §9 · runs/phobert_seg_seed42/test_errors.csv · runs/reply_qwen25_7b_v4_seed42/review.csv</div>
+</section>
+
+<!-- 12 -->
+<section>
+  <div class="kicker">Demo and next steps</div>
+  <h2>Live demo, then a safe path to production</h2>
+  <div class="grid2">
+    <div class="card"><h3>Demo</h3><ul>
+      <li>A morning's inbox triaged at once, urgent first</li>
+      <li>Auto-handled vs sent to an agent, and why</li>
+      <li>Pick a ticket: draft reply + the policy it cites</li></ul></div>
+    <div class="card"><h3>To go live</h3><ul>
+      <li>Label a sample of real tickets</li>
+      <li>Run in shadow mode next to agents first</li>
+      <li>Mask names; legal review of data handling</li>
+      <li>Monitor drift and agent overrides; retrain monthly</li></ul></div>
+  </div>
+  <div class="src">github.com/Dominiku1709/vietnamese-feedback-copilot-capstone</div>
+</section>
+
+</main></div>
+<div id="hint">← → to navigate · P to print</div>
+<script>
+const slides=[...document.querySelectorAll("section")], deck=document.getElementById("deck");
+slides.forEach((s,i)=>{const n=document.createElement("div");n.className="num";n.textContent=`${i+1} / ${slides.length}`;s.appendChild(n)});
+let cur=Math.min(Math.max(parseInt(location.hash.slice(1))-1||0,0),slides.length-1);
+function show(i){cur=Math.min(Math.max(i,0),slides.length-1);slides.forEach((s,j)=>s.classList.toggle("on",j===cur));history.replaceState(null,"","#"+(cur+1))}
+function fit(){deck.style.transform=`scale(${Math.min(innerWidth/1280,innerHeight/720)})`}
+addEventListener("resize",fit);
+addEventListener("keydown",e=>{
+  if(["ArrowRight","PageDown"," ","Enter"].includes(e.key)){e.preventDefault();show(cur+1)}
+  else if(["ArrowLeft","PageUp","Backspace"].includes(e.key)){e.preventDefault();show(cur-1)}
+  else if(e.key==="Home")show(0); else if(e.key==="End")show(slides.length-1);
+  else if(e.key.toLowerCase()==="p")print();
+});
+document.getElementById("stage").addEventListener("click",e=>show(cur+(e.clientX>innerWidth/2?1:-1)));
+fit();show(cur);
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "splits": [
+    "dev",
+    "test"
+  ],
+  "n_tickets": 3336,
+  "n_dated": 2970,
+  "n_undated_relative_dates": 366,
+  "weeks": {
+    "first": "2016-12-05",
+    "last": "2020-08-17",
+    "n": 194
+  },
+  "median_tickets_per_week": 2.0,
+  "alerts_pred": 75,
+  "alerts_gold": 76,
+  "alerts_both": 51,
+  "precision_vs_gold": 0.68,
+  "recall_vs_gold": 0.6711,
+  "rule": {
+    "window": 8,
+    "k_sigma": 2.0,
+    "min_count": 3
+  }
+}

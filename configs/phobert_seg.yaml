@@ -1,0 +1,19 @@
+# Controlled experiment, arm A: WITH word segmentation.
+# Identical to phobert_noseg.yaml except data.segmenter.
+run_name: phobert_seg
+seed: 42
+data:
+  segmenter: vncorenlp   # fallback: underthesea (note it in the report)
+model:
+  name: vinai/phobert-base
+  max_length: 256        # PhoBERT's position limit
+train:
+  lr: 2.0e-5
+  batch_size: 16         # per device; Kaggle T4 x2 -> effective 32
+  epochs: 5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  fp16: true
+  checkpoint_dir: /kaggle/working/checkpoints
+  model_dir: /kaggle/working/artifacts
+threshold: 0.5

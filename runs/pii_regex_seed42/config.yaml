@@ -1,0 +1,7 @@
+run_name: pii_regex
+seed: 42
+cases: data/eval/pii_cases.jsonl
+scan_splits:
+- train
+- dev
+- test

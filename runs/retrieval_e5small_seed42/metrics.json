@@ -1,0 +1,15 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "n_chunks": 25,
+  "n_queries": 20,
+  "comment": {
+    "recall@1": 0.6,
+    "recall@3": 0.85,
+    "recall@5": 0.975
+  },
+  "comment+aspects": {
+    "recall@1": 0.6,
+    "recall@3": 0.875,
+    "recall@5": 0.95
+  }
+}

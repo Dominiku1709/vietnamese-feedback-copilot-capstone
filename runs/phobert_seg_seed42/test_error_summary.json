@@ -1,0 +1,170 @@
+{
+  "n_errors": 726,
+  "n_total": 2224,
+  "by_length": {
+    "100-200": {
+      "n": 1186,
+      "error_rate": 0.3153
+    },
+    "200-400": {
+      "n": 449,
+      "error_rate": 0.4321
+    },
+    "<100": {
+      "n": 529,
+      "error_rate": 0.2495
+    },
+    ">=400": {
+      "n": 60,
+      "error_rate": 0.4333
+    }
+  },
+  "by_star": {
+    "1": {
+      "n": 388,
+      "error_rate": 0.4149
+    },
+    "2": {
+      "n": 181,
+      "error_rate": 0.337
+    },
+    "3": {
+      "n": 258,
+      "error_rate": 0.2984
+    },
+    "4": {
+      "n": 397,
+      "error_rate": 0.3123
+    },
+    "5": {
+      "n": 1000,
+      "error_rate": 0.303
+    }
+  },
+  "by_n_gold_aspects": {
+    "0": {
+      "n": 37,
+      "error_rate": 0.7297
+    },
+    "1": {
+      "n": 290,
+      "error_rate": 0.3345
+    },
+    "2": {
+      "n": 546,
+      "error_rate": 0.3333
+    },
+    "3": {
+      "n": 562,
+      "error_rate": 0.3096
+    },
+    "4": {
+      "n": 445,
+      "error_rate": 0.3056
+    },
+    "5": {
+      "n": 220,
+      "error_rate": 0.3318
+    },
+    "6": {
+      "n": 99,
+      "error_rate": 0.2727
+    },
+    "7": {
+      "n": 21,
+      "error_rate": 0.381
+    },
+    "8": {
+      "n": 3,
+      "error_rate": 0.3333
+    },
+    "9": {
+      "n": 1,
+      "error_rate": 1.0
+    }
+  },
+  "most_missed_aspects": [
+    [
+      "SER&ACC",
+      154
+    ],
+    [
+      "GENERAL",
+      88
+    ],
+    [
+      "PERFORMANCE",
+      62
+    ],
+    [
+      "DESIGN",
+      45
+    ],
+    [
+      "SCREEN",
+      39
+    ],
+    [
+      "FEATURES",
+      37
+    ],
+    [
+      "PRICE",
+      35
+    ],
+    [
+      "CAMERA",
+      11
+    ],
+    [
+      "STORAGE",
+      5
+    ],
+    [
+      "BATTERY",
+      3
+    ]
+  ],
+  "most_extra_aspects": [
+    [
+      "GENERAL",
+      187
+    ],
+    [
+      "PRICE",
+      61
+    ],
+    [
+      "PERFORMANCE",
+      39
+    ],
+    [
+      "SER&ACC",
+      37
+    ],
+    [
+      "BATTERY",
+      28
+    ],
+    [
+      "FEATURES",
+      25
+    ],
+    [
+      "DESIGN",
+      14
+    ],
+    [
+      "CAMERA",
+      10
+    ],
+    [
+      "SCREEN",
+      7
+    ]
+  ],
+  "priority_errors": {
+    "missed_negative(FN)": 84,
+    "false_alarm(FP)": 126
+  }
+}

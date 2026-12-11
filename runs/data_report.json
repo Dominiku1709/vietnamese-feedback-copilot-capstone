@@ -1,0 +1,288 @@
+{
+  "train": {
+    "n": 7786,
+    "label_counts": {
+      "BATTERY": 3604,
+      "CAMERA": 2146,
+      "DESIGN": 1378,
+      "FEATURES": 2642,
+      "GENERAL": 4866,
+      "PERFORMANCE": 4140,
+      "PRICE": 2061,
+      "SCREEN": 949,
+      "SER&ACC": 1995,
+      "STORAGE": 91,
+      "NEG": 4302
+    },
+    "label_rate": {
+      "BATTERY": 0.4629,
+      "CAMERA": 0.2756,
+      "DESIGN": 0.177,
+      "FEATURES": 0.3393,
+      "GENERAL": 0.625,
+      "PERFORMANCE": 0.5317,
+      "PRICE": 0.2647,
+      "SCREEN": 0.1219,
+      "SER&ACC": 0.2562,
+      "STORAGE": 0.0117,
+      "NEG": 0.5525
+    },
+    "aspect_polarity": {
+      "BATTERY": {
+        "Positive": 2027,
+        "Neutral": 349,
+        "Negative": 1228
+      },
+      "CAMERA": {
+        "Positive": 1231,
+        "Neutral": 288,
+        "Negative": 627
+      },
+      "DESIGN": {
+        "Positive": 999,
+        "Neutral": 77,
+        "Negative": 302
+      },
+      "FEATURES": {
+        "Positive": 785,
+        "Neutral": 198,
+        "Negative": 1659
+      },
+      "GENERAL": {
+        "Positive": 3627,
+        "Neutral": 290,
+        "Negative": 949
+      },
+      "PERFORMANCE": {
+        "Positive": 2253,
+        "Neutral": 391,
+        "Negative": 1496
+      },
+      "PRICE": {
+        "Positive": 609,
+        "Neutral": 1136,
+        "Negative": 316
+      },
+      "SCREEN": {
+        "Positive": 514,
+        "Neutral": 56,
+        "Negative": 379
+      },
+      "SER&ACC": {
+        "Positive": 1401,
+        "Neutral": 107,
+        "Negative": 487
+      },
+      "STORAGE": {
+        "Positive": 59,
+        "Neutral": 11,
+        "Negative": 21
+      }
+    },
+    "mean_aspects_per_comment": 3.066,
+    "no_aspect_rate": 0.0148,
+    "n_star": {
+      "1": 1271,
+      "2": 567,
+      "3": 1012,
+      "4": 1266,
+      "5": 3670
+    },
+    "chars_p50_p95_max": [
+      128,
+      342,
+      843
+    ]
+  },
+  "dev": {
+    "n": 1112,
+    "label_counts": {
+      "BATTERY": 504,
+      "CAMERA": 296,
+      "DESIGN": 187,
+      "FEATURES": 381,
+      "GENERAL": 689,
+      "PERFORMANCE": 582,
+      "PRICE": 252,
+      "SCREEN": 121,
+      "SER&ACC": 290,
+      "STORAGE": 14,
+      "NEG": 596
+    },
+    "label_rate": {
+      "BATTERY": 0.4532,
+      "CAMERA": 0.2662,
+      "DESIGN": 0.1682,
+      "FEATURES": 0.3426,
+      "GENERAL": 0.6196,
+      "PERFORMANCE": 0.5234,
+      "PRICE": 0.2266,
+      "SCREEN": 0.1088,
+      "SER&ACC": 0.2608,
+      "STORAGE": 0.0126,
+      "NEG": 0.536
+    },
+    "aspect_polarity": {
+      "BATTERY": {
+        "Positive": 303,
+        "Neutral": 51,
+        "Negative": 150
+      },
+      "CAMERA": {
+        "Positive": 172,
+        "Neutral": 36,
+        "Negative": 88
+      },
+      "DESIGN": {
+        "Positive": 135,
+        "Neutral": 12,
+        "Negative": 40
+      },
+      "FEATURES": {
+        "Positive": 115,
+        "Neutral": 33,
+        "Negative": 233
+      },
+      "GENERAL": {
+        "Positive": 528,
+        "Neutral": 34,
+        "Negative": 127
+      },
+      "PERFORMANCE": {
+        "Positive": 327,
+        "Neutral": 45,
+        "Negative": 210
+      },
+      "PRICE": {
+        "Positive": 72,
+        "Neutral": 144,
+        "Negative": 36
+      },
+      "SCREEN": {
+        "Positive": 62,
+        "Neutral": 12,
+        "Negative": 47
+      },
+      "SER&ACC": {
+        "Positive": 199,
+        "Neutral": 13,
+        "Negative": 78
+      },
+      "STORAGE": {
+        "Positive": 11,
+        "Neutral": 1,
+        "Negative": 2
+      }
+    },
+    "mean_aspects_per_comment": 2.982,
+    "no_aspect_rate": 0.0162,
+    "n_star": {
+      "1": 172,
+      "2": 81,
+      "3": 156,
+      "4": 188,
+      "5": 515
+    },
+    "chars_p50_p95_max": [
+      125,
+      325,
+      613
+    ]
+  },
+  "test": {
+    "n": 2224,
+    "label_counts": {
+      "BATTERY": 1014,
+      "CAMERA": 588,
+      "DESIGN": 398,
+      "FEATURES": 711,
+      "GENERAL": 1381,
+      "PERFORMANCE": 1172,
+      "PRICE": 569,
+      "SCREEN": 269,
+      "SER&ACC": 593,
+      "STORAGE": 27,
+      "NEG": 1243
+    },
+    "label_rate": {
+      "BATTERY": 0.4559,
+      "CAMERA": 0.2644,
+      "DESIGN": 0.179,
+      "FEATURES": 0.3197,
+      "GENERAL": 0.621,
+      "PERFORMANCE": 0.527,
+      "PRICE": 0.2558,
+      "SCREEN": 0.121,
+      "SER&ACC": 0.2666,
+      "STORAGE": 0.0121,
+      "NEG": 0.5589
+    },
+    "aspect_polarity": {
+      "BATTERY": {
+        "Positive": 554,
+        "Neutral": 92,
+        "Negative": 368
+      },
+      "CAMERA": {
+        "Positive": 346,
+        "Neutral": 71,
+        "Negative": 171
+      },
+      "DESIGN": {
+        "Positive": 274,
+        "Neutral": 28,
+        "Negative": 96
+      },
+      "FEATURES": {
+        "Positive": 200,
+        "Neutral": 52,
+        "Negative": 459
+      },
+      "GENERAL": {
+        "Positive": 1004,
+        "Neutral": 83,
+        "Negative": 294
+      },
+      "PERFORMANCE": {
+        "Positive": 602,
+        "Neutral": 116,
+        "Negative": 454
+      },
+      "PRICE": {
+        "Positive": 162,
+        "Neutral": 328,
+        "Negative": 79
+      },
+      "SCREEN": {
+        "Positive": 136,
+        "Neutral": 17,
+        "Negative": 116
+      },
+      "SER&ACC": {
+        "Positive": 399,
+        "Neutral": 27,
+        "Negative": 167
+      },
+      "STORAGE": {
+        "Positive": 18,
+        "Neutral": 3,
+        "Negative": 6
+      }
+    },
+    "mean_aspects_per_comment": 3.022,
+    "no_aspect_rate": 0.0166,
+    "n_star": {
+      "1": 388,
+      "2": 181,
+      "3": 258,
+      "4": 397,
+      "5": 1000
+    },
+    "chars_p50_p95_max": [
+      128,
+      336,
+      850
+    ]
+  },
+  "train_test_text_overlap": 5
+}

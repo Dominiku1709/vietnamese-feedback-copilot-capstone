@@ -1,0 +1,5 @@
+# PRD §6.3: regex PII masker evaluated on 20 hand-written strings (synthetic, no real customer data).
+run_name: pii_regex
+seed: 42
+cases: data/eval/pii_cases.jsonl
+scan_splits: [train, dev, test]   # count matches on the real data (counts only, no text saved)

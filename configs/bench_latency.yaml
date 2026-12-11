@@ -1,0 +1,9 @@
+# PRD FR-7.2 (reduced, §9.1): CPU latency of the served triage model, PyTorch FP32 only (ONNX cut).
+# Measures segmentation + tokenisation + PhoBERT forward, in-process (HTTP adds ~1 ms locally).
+run_name: bench_latency
+seed: 42
+serve_config: configs/serve.yaml
+warmup: 20
+timed: 200                # requests (items); batch 16 -> ceil(200 / 16) batches
+batch_sizes: [1, 16]
+threads: [0, 2]           # 0 = torch default (all available); 2 ~ the PRD's 2-vCPU target machine

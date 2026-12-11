@@ -1,0 +1,46 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "logical_cpus": 16,
+  "torch": "2.9.1+cpu",
+  "torch_default_threads": 10,
+  "model_dir": "artifacts/phobert_seg_seed42",
+  "precision": "fp32",
+  "results": [
+    {
+      "threads": 10,
+      "batch_size": 1,
+      "n_batches": 200,
+      "batch_ms_p50": 31.3,
+      "batch_ms_p95": 64.1,
+      "per_item_ms_p50": 31.3,
+      "throughput_per_s": 28.0
+    },
+    {
+      "threads": 10,
+      "batch_size": 16,
+      "n_batches": 13,
+      "batch_ms_p50": 727.1,
+      "batch_ms_p95": 1822.7,
+      "per_item_ms_p50": 45.4,
+      "throughput_per_s": 17.3
+    },
+    {
+      "threads": 2,
+      "batch_size": 1,
+      "n_batches": 200,
+      "batch_ms_p50": 65.9,
+      "batch_ms_p95": 138.8,
+      "per_item_ms_p50": 65.9,
+      "throughput_per_s": 13.4
+    },
+    {
+      "threads": 2,
+      "batch_size": 16,
+      "n_batches": 13,
+      "batch_ms_p50": 1667.1,
+      "batch_ms_p95": 2523.4,
+      "per_item_ms_p50": 104.2,
+      "throughput_per_s": 9.4
+    }
+  ]
+}

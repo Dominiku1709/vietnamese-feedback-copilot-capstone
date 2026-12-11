@@ -1,0 +1,9 @@
+run_name: alerts_phobert_seg
+seed: 42
+source_run: runs/phobert_seg_thresholds_seed42
+splits:
+- dev
+- test
+window: 8
+k_sigma: 2.0
+min_count: 3

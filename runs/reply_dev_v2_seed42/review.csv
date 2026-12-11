@@ -1,0 +1,83 @@
+﻿test_idx,comment_masked,aspects,teams,priority,retrieved_ids,cited_ids,cited_text,reply_vi,llm_needs_human,llm_reason,guardrail_failures,hitl_reasons,needs_human,latency_s,prompt_tokens,output_tokens,faithful,unsupported_claims,tone_ok,notes
+93,"Máy mới mua đc tầm 2 tuần xài bắt đầu lag kinh khủng. Kéo ko mượt nữa mà kiểu rít rít. Chậm , đã vậy còn lâu lâu tự nhiên bị đứng xong văng ra khi đang sd. Máy mình chủ yếu chỉ fb Zalo vs xài mấy app nhỏ chẳng có 1 cái game nào. Thất vọng tràn trề. Báo là đổi máy khi có lỗi đem ra thì lại bảo để gửi lên hãng kiểm tra lỗi vài ngày. Thua","GENERAL,PERFORMANCE",Product feedback|Tech support,High,"doi-tra#4,doi-tra#2,phan-mem#2,phan-mem#3,doi-tra#3",doi-tra#2,"[doi-tra#2] Chính sách đổi trả sản phẩm — Đổi máy mới do lỗi nhà sản xuất
+Trong **7 ngày đầu tiên kể từ ngày nhận máy**, nếu máy có lỗi phần cứng do nhà sản xuất (ví dụ: không lên nguồn,
+loa rè, cảm ứng loạn, camera không lấy nét, sạc không vào, máy tự khởi động lại liên tục), khách được **đổi một máy
+mới cùng mẫu, cùng màu**. Nếu mẫu đó hết hàng, khách được đổi sang mẫu khác có giá bằng hoặc cao hơn và bù phần
+chênh lệch. Lỗi phải được kỹ thuật viên PhoneHub VN kiểm tra và xác nhận trước khi đổi; thời gian kiểm tra thường
+trong vòng 1 giờ tại cửa hàng. Từ ngày thứ 8 trở đi, máy lỗi được xử lý theo chính sách bảo hành, không đổi máy mới.","Xin lỗi vì máy của anh/chị đang gặp vấn đề. PhoneHub VN rất tiếc khi nghe anh/chị gặp phải tình trạng này. Theo chính sách của chúng tôi, máy có lỗi phần cứng do nhà sản xuất như giật lag, đơ, hoặc tự thoát ứng dụng sẽ được đổi máy mới trong 7 ngày đầu kể từ ngày nhận máy. Anh/chị vui lòng mang máy đến cửa hàng để kỹ thuật viên kiểm tra và xác nhận lỗi. Nếu máy cần gửi về hãng để kiểm tra, thời gian sẽ kéo dài từ 1-3 ngày. PhoneHub VN sẽ nhanh chóng xử lý và đổi máy mới cho anh/chị.",False,,,low_confidence,True,7.76,1522,180,,,,
+465,"E mua con 7 plus đc 5 ngày, hnay e thấy cái viền nó bị hở ra ạ. Mọi người cho e hỏi bh e ra tgdd có đc đổi máy mới k ạ",DESIGN,Product feedback,High,"doi-tra#2,doi-tra#4,doi-tra#3,phan-mem#3,pin-va-sac#1",pin-va-sac#1,"[pin-va-sac#1] Pin, sạc và nhiệt độ máy — Pin tụt nhanh
+Trong 3 đến 5 ngày đầu sử dụng, máy mới thường tốn pin hơn bình thường do đồng bộ dữ liệu, cài ứng dụng và lập chỉ
+mục. Nếu pin vẫn tụt nhanh sau thời gian này, khách có thể: kiểm tra mục Pin trong Cài đặt để xem ứng dụng nào dùng
+nhiều pin; giảm độ sáng màn hình hoặc bật độ sáng tự động; tắt các kết nối không dùng; cập nhật phần mềm lên bản mới
+nhất. Nếu đã làm các bước trên mà pin vẫn tụt bất thường, khách mang máy đến cửa hàng để kỹ thuật viên **đo dung
+lượng pin miễn phí**. Trong 7 ngày đầu, máy lỗi pin do nhà sản xuất được đổi máy mới theo chính sách đổi trả; trong
+12 tháng đầu, pin có dung lượng dưới 80% được thay miễn phí theo chính sách bảo hành.","Xin lỗi về tình trạng máy của anh/chị, chúng tôi hiểu anh/chị đang gặp vấn đề. Theo chính sách của PhoneHub VN, lỗi phần cứng do nhà sản xuất như viền máy bị hở được xử lý trong 7 ngày đầu tiên kể từ ngày nhận máy. Tuy nhiên, lỗi này không phải do nhà sản xuất gây ra, nên không thuộc phạm vi đổi máy mới. Anh/chị có thể mang máy đến cửa hàng để kỹ thuật viên kiểm tra và tư vấn cụ thể hơn. Rất xin lỗi về sự bất tiện này.",False,,,low_confidence,True,6.61,1490,159,,,,
+477,"Sản phẩm điện thoại cứ bị mất sóng rất ức chế, nhiều lúc nói bên kia ko nghe hay đang nói mà tự dưng tắt cuộc gọi và bên kia ko nghe thấy bên mình nói gì nữa",FEATURES,Tech support,High,"phan-mem#3,doi-tra#4,doi-tra#2,phan-mem#1,doi-tra#1",phan-mem#3,"[phan-mem#3] Phần mềm, cập nhật và hiệu năng — Lỗi vân tay, nhận diện khuôn mặt và kết nối
+Vân tay nhận chậm hoặc không nhận thường cải thiện khi khách xóa và đăng ký lại vân tay, lau sạch cảm biến, và
+tháo miếng dán màn hình không tương thích. Lỗi Bluetooth, Wi-Fi hoặc cuộc gọi bị ngắt nên được thử lại sau khi khởi
+động lại máy và đặt lại cài đặt mạng. Nếu lỗi xuất hiện ngay sau một bản cập nhật, khách nên báo cho PhoneHub VN kèm
+tên phiên bản phần mềm; cửa hàng sẽ ghi nhận và chuyển thông tin cho hãng sản xuất. PhoneHub VN không cam kết thời
+điểm hãng phát hành bản sửa lỗi.","Xin lỗi về tình trạng mất sóng của anh/chị, tôi hiểu điều này rất phiền toái. Để kiểm tra và khắc phục, anh/chị có thể thử khởi động lại máy và đặt lại cài đặt mạng. Nếu tình trạng vẫn tiếp diễn, anh/chị vui lòng báo cho PhoneHub VN và cung cấp tên phiên bản phần mềm đang sử dụng. Chúng tôi sẽ ghi nhận và chuyển thông tin cho hãng sản xuất để xử lý.",False,,,,False,5.64,1421,136,,,,
+572,"Mình mua rồi, dùng thử sẽ thấy tuyệt vời luôn. Pin trâu, máy khoẻ, dùng chỉ ấm ấm nếu chơi game lâu chứ ko nóng như các review.","BATTERY,GENERAL,PERFORMANCE",Product feedback|Tech support,Normal,"pin-va-sac#2,pin-va-sac#1,pin-va-sac#3,phan-mem#2,doi-tra#4",pin-va-sac#1,"[pin-va-sac#1] Pin, sạc và nhiệt độ máy — Pin tụt nhanh
+Trong 3 đến 5 ngày đầu sử dụng, máy mới thường tốn pin hơn bình thường do đồng bộ dữ liệu, cài ứng dụng và lập chỉ
+mục. Nếu pin vẫn tụt nhanh sau thời gian này, khách có thể: kiểm tra mục Pin trong Cài đặt để xem ứng dụng nào dùng
+nhiều pin; giảm độ sáng màn hình hoặc bật độ sáng tự động; tắt các kết nối không dùng; cập nhật phần mềm lên bản mới
+nhất. Nếu đã làm các bước trên mà pin vẫn tụt bất thường, khách mang máy đến cửa hàng để kỹ thuật viên **đo dung
+lượng pin miễn phí**. Trong 7 ngày đầu, máy lỗi pin do nhà sản xuất được đổi máy mới theo chính sách đổi trả; trong
+12 tháng đầu, pin có dung lượng dưới 80% được thay miễn phí theo chính sách bảo hành.","Chị/chị đã có trải nghiệm tốt với sản phẩm, cảm ơn chị đã chia sẻ! Nếu có thêm câu hỏi hay cần hỗ trợ gì, PhoneHub VN luôn sẵn sàng giúp đỡ chị.",False,,,,False,3.61,1461,80,,,,
+714,"Mình mua sài đc gần 1 tháng gọi Zalo thì bị nhiễu sóng kêu rít rít chói tai, ra TGDD đổi cho cái mới vẫn bị, giờ ko biết sao luôn. Pin khoẻ, camera OK, chỉ có Zalo bị, mà mình sài Zalo thường xuyên nên ko thể sài đại dc","BATTERY,CAMERA,FEATURES,PERFORMANCE",Tech support,High,"phan-mem#3,doi-tra#4,doi-tra#2,pin-va-sac#1,bao-hanh#1","doi-tra#4,doi-tra#2","[doi-tra#4] Chính sách đổi trả sản phẩm — Giao sai sản phẩm hoặc máy có dấu hiệu đã qua sử dụng
+Nếu khách nhận được máy khác mẫu, khác màu, khác dung lượng so với đơn hàng, hoặc máy có dấu hiệu đã qua sử
+dụng (đã kích hoạt, có tài khoản người khác, trầy xước, hộp đã bóc), khách vui lòng **không kích hoạt máy**, chụp
+ảnh tình trạng máy và hộp, rồi báo cho PhoneHub VN **trong vòng 48 giờ kể từ khi nhận hàng**. PhoneHub VN sẽ thu hồi
+máy và giao lại đúng sản phẩm mới, không tính thêm phí. Trường hợp này luôn được chuyển cho nhân viên xử lý trực
+tiếp và được ghi nhận là khiếu nại dịch vụ.
+
+[doi-tra#2] Chính sách đổi trả sản phẩm — Đổi máy mới do lỗi nhà sản xuất
+Trong **7 ngày đầu tiên kể từ ngày nhận máy**, nếu máy có lỗi phần cứng do nhà sản xuất (ví dụ: không lên nguồn,
+loa rè, cảm ứng loạn, camera không lấy nét, sạc không vào, máy tự khởi động lại liên tục), khách được **đổi một máy
+mới cùng mẫu, cùng màu**. Nếu mẫu đó hết hàng, khách được đổi sang mẫu khác có giá bằng hoặc cao hơn và bù phần
+chênh lệch. Lỗi phải được kỹ thuật viên PhoneHub VN kiểm tra và xác nhận trước khi đổi; thời gian kiểm tra thường
+trong vòng 1 giờ tại cửa hàng. Từ ngày thứ 8 trở đi, máy lỗi được xử lý theo chính sách bảo hành, không đổi máy mới.","Xin lỗi vì tình trạng Zalo của anh/chị gặp phải. PhoneHub VN sẽ kiểm tra và xác nhận lỗi này. Anh/chị vui lòng mang máy đến cửa hàng gần nhất trong vòng 48 giờ kể từ khi nhận hàng để kỹ thuật viên kiểm tra và xử lý. Nếu lỗi do nhà sản xuất, anh/chị sẽ được đổi máy mới theo chính sách đổi trả trong 7 ngày đầu tiên. Cảm ơn anh/chị đã phản hồi.",False,,,low_confidence,True,5.65,1525,145,,,,
+806,"Sử dụng hơn 2 tuần thấy máy này ổn lắm ạ, vân tay mượt, Liên Quân bật cấu hình cao nhất vẫn mượt như thường, Pubg và Free Fire ổn. Chơi vài trận thì máy ấm ấm chứ ko nóng lắm đâu ạ, pin trâu lắm, 1 lần sạc chơi suốt 27 tiếng: lướt wed, xem phim, Face, Zalo,.. Vài ba trận game. Với con máy giá tầm trung thì e thì quá ổn!","BATTERY,FEATURES,GENERAL,PERFORMANCE,PRICE",Product feedback|Sales|Tech support,Normal,"pin-va-sac#2,pin-va-sac#1,pin-va-sac#3,phan-mem#2,doi-tra#4",pin-va-sac#2,"[pin-va-sac#2] Pin, sạc và nhiệt độ máy — Máy nóng khi chơi game hoặc sạc
+Máy ấm lên khi chơi game nặng, quay video dài hoặc sạc nhanh là hiện tượng bình thường. Khách nên tháo ốp lưng dày
+khi chơi game lâu, không vừa sạc vừa chơi game nặng và để máy nơi thoáng. Máy được xem là bất thường khi nóng đến mức
+**tự tắt, tự giảm độ sáng liên tục hoặc hiện cảnh báo nhiệt độ** khi chỉ dùng tác vụ nhẹ như lướt web hay nhắn tin.
+Trường hợp này khách nên mang máy đến cửa hàng để kiểm tra; nếu xác định lỗi phần cứng, máy được xử lý theo chính
+sách đổi trả hoặc bảo hành tùy thời điểm.","Chị/chị sử dụng máy được hơn 2 tuần và cảm thấy hài lòng với trải nghiệm, chúng tôi rất vui mừng. Pin của máy thực sự bền, có thể chơi game và lướt web suốt 27 tiếng. Hiện tượng máy ấm lên khi chơi game là bình thường, nhưng nếu chị gặp vấn đề như tự tắt hoặc giảm độ sáng liên tục, vui lòng mang máy đến cửa hàng để kiểm tra. Cảm ơn chị đã chia sẻ đánh giá tích cực!",False,,,,False,5.33,1540,143,,,,
+819,Máy xài ngon pin trâu camera chụp đẹp mình mới mua và trải nghiệm máy mượt tầm giá này là quá ok. Đừng nghe mấy thằng fan ss này kia phán tào lao,"BATTERY,CAMERA,GENERAL,PERFORMANCE,PRICE",Product feedback|Sales|Tech support,Normal,"doi-tra#4,doi-tra#2,pin-va-sac#1,giao-hang#2,phan-mem#3",,,"Chị/chị cảm ơn chị đã hài lòng với trải nghiệm sử dụng máy. PhoneHub VN rất vui khi nghe chị nói máy pin trâu và camera chụp đẹp. Nếu có thêm câu hỏi hay cần hỗ trợ gì về sản phẩm, chị vui lòng liên hệ với chúng tôi nhé.",False,,,low_confidence,True,3.83,1480,92,,,,
+848,"Máy dùng chán quá giật lag kinh khủng vừa mua về chơi 1 trận pubg thì bị out ra ,vân tay cũng không nhạy nữa 😡","FEATURES,GENERAL,PERFORMANCE",Product feedback|Tech support,High,"phan-mem#2,pin-va-sac#2,phan-mem#3,doi-tra#4,giao-hang#2",phan-mem#2,"[phan-mem#2] Phần mềm, cập nhật và hiệu năng — Máy giật lag, đơ hoặc tự thoát ứng dụng
+Máy chạy chậm, giật khi chơi game hay tự thoát ứng dụng thường do bộ nhớ trong gần đầy, quá nhiều ứng dụng chạy nền,
+hoặc ứng dụng chưa tương thích với phiên bản hệ điều hành. Khách có thể thử: khởi động lại máy; giải phóng bộ nhớ
+trong (nên để trống ít nhất 10% dung lượng); cập nhật ứng dụng và hệ điều hành; gỡ ứng dụng không dùng. Nếu lỗi vẫn
+tiếp diễn, kỹ thuật viên sẽ kiểm tra và có thể cài đặt lại phần mềm gốc miễn phí. Lỗi phần cứng gây treo máy hoặc tự
+khởi động lại được xử lý theo chính sách đổi trả trong 7 ngày đầu hoặc bảo hành 12 tháng.","Xin lỗi về sự bất tiện này, [anh/chị]. Máy của [anh/chị] đang gặp phải tình trạng giật lag và vân tay không nhạy. Chúng tôi khuyên [anh/chị] nên thử khởi động lại máy và giải phóng bộ nhớ (nên để trống ít nhất 10% dung lượng). Nếu tình trạng vẫn tiếp diễn, kỹ thuật viên của chúng tôi sẽ kiểm tra và có thể cài đặt lại phần mềm gốc miễn phí. [PhoneHub VN] cited_chunk_ids: [phan-mem#2]",False,,,low_confidence,True,6.08,1415,153,,,,
+854,Trong tầm giá này thì Y11 cân tất ! Quá ngon so với xiaomi redmi 8 và không hối hận khi mua máy này ! Máy này sánh ngang với nokia 5.1vplú vẫn ok,"GENERAL,PRICE",Product feedback|Sales,Normal,"doi-tra#4,gia-va-tra-gop#1,doi-tra#2,bao-hanh#3,pin-va-sac#2",[EMAIL],,"Chị/chị đã hài lòng với Y11 của PhoneHub VN, chúng tôi rất vui mừng. Y11 thực sự là một lựa chọn tốt trong tầm giá này, so sánh với Xiaomi Redmi 8 và Nokia 5.1, chị đã chọn đúng sản phẩm phù hợp với nhu cầu của mình.",False,,citation_not_retrieved,"low_confidence,reply_guardrail_failed",True,4.21,1428,102,,,,
+882,Tốt OK dùng ngón lắm. Trước dùng có. Live ok lắm h đổi mới con này cũng thấy tốt Mọi người dùng đi OK lắm ủng hộ hàng Việt,"GENERAL,SER&ACC",CS/Logistics|Product feedback,Normal,"doi-tra#2,doi-tra#4,doi-tra#1,doi-tra#3,bao-hanh#1",,,"Chị/chị rất hài lòng với sản phẩm và dịch vụ của PhoneHub VN, chúng tôi rất vui mừng. Để đảm bảo chất lượng sản phẩm, chúng tôi luôn nỗ lực cải thiện dịch vụ của mình. Cảm ơn chị/chị đã ủng hộ hàng Việt Nam!",False,,,low_confidence,True,3.71,1451,90,,,,
+947,"Sử dụng được 5 tháng tất cả đều ổn , nhưng chán mỗi việc pin để qua đêm tuột 6% + Camera quá xấu ,khi chụp xa còn bị mờ quay tối thì nhiều hột 😒","BATTERY,CAMERA,GENERAL",Product feedback|Tech support,High,"pin-va-sac#1,doi-tra#4,pin-va-sac#3,bao-hanh#1,doi-tra#2","pin-va-sac#1,bao-hanh#1","[pin-va-sac#1] Pin, sạc và nhiệt độ máy — Pin tụt nhanh
+Trong 3 đến 5 ngày đầu sử dụng, máy mới thường tốn pin hơn bình thường do đồng bộ dữ liệu, cài ứng dụng và lập chỉ
+mục. Nếu pin vẫn tụt nhanh sau thời gian này, khách có thể: kiểm tra mục Pin trong Cài đặt để xem ứng dụng nào dùng
+nhiều pin; giảm độ sáng màn hình hoặc bật độ sáng tự động; tắt các kết nối không dùng; cập nhật phần mềm lên bản mới
+nhất. Nếu đã làm các bước trên mà pin vẫn tụt bất thường, khách mang máy đến cửa hàng để kỹ thuật viên **đo dung
+lượng pin miễn phí**. Trong 7 ngày đầu, máy lỗi pin do nhà sản xuất được đổi máy mới theo chính sách đổi trả; trong
+12 tháng đầu, pin có dung lượng dưới 80% được thay miễn phí theo chính sách bảo hành.
+
+[bao-hanh#1] Chính sách bảo hành — Thời hạn bảo hành
+Điện thoại mới mua tại PhoneHub VN được bảo hành **12 tháng kể từ ngày mua** ghi trên hóa đơn.
+Pin được bảo hành **trong 12 tháng đầu kể từ ngày mua** nếu dung lượng pin tối đa đo được **dưới 80%** dung lượng
+thiết kế; trong trường hợp đó pin được thay miễn phí. Chính sách bảo hành pin áp dụng ngay từ ngày đầu tiên sau khi
+mua, không cần chờ hết một thời gian sử dụng nào. Sạc và cáp đi kèm hộp được bảo hành 6 tháng. Máy đổi mới theo
+chính sách đổi trả tiếp tục thời hạn bảo hành còn lại của máy cũ, không tính lại từ đầu.","Chị/chị đã sử dụng máy được 5 tháng và cảm thấy ổn định, nhưng gặp vấn đề về pin và camera, chúng tôi rất tiếc về điều đó. Về pin, sau 5 tháng sử dụng, pin tụt 6% khi sạc qua đêm là điều bình thường do đồng bộ dữ liệu và các ứng dụng. Nếu pin vẫn tụt nhanh sau 3-5 ngày đầu, chị/chị có thể kiểm tra các bước trong chính sách pin của chúng tôi. Về camera, chúng tôi sẽ kiểm tra kỹ hơn. Chị/chị vui lòng chụp ảnh tình trạng camera và gửi cho chúng tôi. Chúng tôi sẽ xử lý theo quy trình kiểm tra camera trong chính sách bảo hành.",False,,,,False,7.65,1474,196,,,,
+1083,Dùng rất ok ... Máy thiết kế đẹp Pin trâu màn hình thiết kế to cầm rất chắc tay Máy trong tầm gia,"BATTERY,DESIGN,GENERAL,PRICE,SCREEN",Product feedback|Sales|Tech support,Normal,"pin-va-sac#1,pin-va-sac#2,giao-hang#2,doi-tra#4,bao-hanh#1","pin-va-sac#1,pin-va-sac#2","[pin-va-sac#1] Pin, sạc và nhiệt độ máy — Pin tụt nhanh
+Trong 3 đến 5 ngày đầu sử dụng, máy mới thường tốn pin hơn bình thường do đồng bộ dữ liệu, cài ứng dụng và lập chỉ
+mục. Nếu pin vẫn tụt nhanh sau thời gian này, khách có thể: kiểm tra mục Pin trong Cài đặt để xem ứng dụng nào dùng
+nhiều pin; giảm độ sáng màn hình hoặc bật độ sáng tự động; tắt các kết nối không dùng; cập nhật phần mềm lên bản mới
+nhất. Nếu đã làm các bước trên mà pin vẫn tụt bất thường, khách mang máy đến cửa hàng để kỹ thuật viên **đo dung
+lượng pin miễn phí**. Trong 7 ngày đầu, máy lỗi pin do nhà sản xuất được đổi máy mới theo chính sách đổi trả; trong
+12 tháng đầu, pin có dung lượng dưới 80% được thay miễn phí theo chính sách bảo hành.
+
+[pin-va-sac#2] Pin, sạc và nhiệt độ máy — Máy nóng khi chơi game hoặc sạc
+Máy ấm lên khi chơi game nặng, quay video dài hoặc sạc nhanh là hiện tượng bình thường. Khách nên tháo ốp lưng dày
+khi chơi game lâu, không vừa sạc vừa chơi game nặng và để máy nơi thoáng. Máy được xem là bất thường khi nóng đến mức
+**tự tắt, tự giảm độ sáng liên tục hoặc hiện cảnh báo nhiệt độ** khi chỉ dùng tác vụ nhẹ như lướt web hay nhắn tin.
+Trường hợp này khách nên mang máy đến cửa hàng để kiểm tra; nếu xác định lỗi phần cứng, máy được xử lý theo chính
+sách đổi trả hoặc bảo hành tùy thời điểm.","Chị/chị đã sử dụng sản phẩm của PhoneHub VN và cảm thấy hài lòng, chúng tôi rất vui mừng. Về thiết kế và pin của máy, chị cho rằng rất phù hợp với nhu cầu sử dụng của mình. Nếu có thêm câu hỏi hay cần hỗ trợ gì nữa, chị vui lòng liên hệ với chúng tôi.",False,,,low_confidence,True,4.69,1444,117,,,,

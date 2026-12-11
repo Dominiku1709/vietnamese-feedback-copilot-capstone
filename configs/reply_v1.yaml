@@ -1,0 +1,12 @@
+# Prompt v1 (first test run, kept for reproducibility). PRD §5.4: grounded reply drafting with citations. D1 = local Ollama qwen2.5:7b-instruct.
+run_name: reply_qwen25_7b
+seed: 42
+ollama_url: http://localhost:11434
+model: qwen2.5:7b-instruct
+prompt_version: v1
+require_citation: always            # FR-4.3 as written
+options: {temperature: 0, seed: 42, num_ctx: 4096}
+top_k: 5                                  # recall@5 = 0.975 (runs/retrieval_e5small_seed42)
+retrieval_config: configs/retrieval.yaml
+hitl_config: configs/hitl.yaml            # triage gate: thresholds + tau + keywords
+sample: {split: test, n_negative: 10, n_other: 10}   # fixed sample for the owner's faithfulness check
