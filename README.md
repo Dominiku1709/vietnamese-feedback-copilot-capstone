@@ -57,6 +57,10 @@ Full diagram: [docs/architecture.md](docs/architecture.md) · Write-up: [docs/re
 
 ### Submission: course capstone
 
+This capstone extends the NLP module project,
+[vietnamese-feedback-copilot](https://github.com/Dominiku1709/vietnamese-feedback-copilot): the same system and
+results, taken further into a product proposal (agent inbox, automation share, cost assumptions, risks, rollout).
+
 | Brief | Slides | Video script |
 |---|---|---|
 | [capstone.txt](docs/brief/capstone.txt) | [index.html](docs/slides/index.html) · [capstone.pptx](docs/slides/capstone.pptx) | [md](docs/video_script.md) · [docx](docs/video_script.docx) |

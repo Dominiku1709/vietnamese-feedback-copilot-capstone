@@ -21,7 +21,7 @@ Mọi con số dưới đây đều có trên slide và lấy từ `runs/` (ngu�
 ### Slide 1: Mở đầu (0:00–0:20)
 > "Em chào thầy, em là Phúc. Đây là Vietnamese Feedback Copilot: hệ thống chuyển phản hồi của khách hàng tới đúng
 > bộ phận, đánh dấu việc gấp và soạn sẵn câu trả lời dựa trên chính sách cửa hàng, trong khi luôn để con người quyết
-> định những trường hợp không chắc chắn."
+> định những trường hợp không chắc chắn. Dự án này là bản mở rộng của dự án NLP em đã làm ở module trước: cùng hệ thống đó, nay em phát triển thành một đề xuất sản phẩm."
 
 ### Slide 2: Vấn đề (0:20–1:20)
 > "Hiện nay, mọi bình luận của khách đều được xử lý thủ công. Nhân viên đọc từng bình luận, quyết định bộ phận nào nhận
