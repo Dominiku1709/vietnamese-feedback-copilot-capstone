@@ -1,0 +1,2 @@
+# Run outputs (LIME HTML pages are ~1.3 MB each) are generated: keep them out of GitHub's language stats
+runs/** linguist-generated
