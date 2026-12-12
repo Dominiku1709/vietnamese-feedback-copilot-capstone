@@ -252,11 +252,11 @@ img.fig{max-width:100%;max-height:330px;border:1px solid var(--line);border-radi
   <ul>
     <li><b>Reviews are not tickets.</b> Real tickets have refunds, order numbers and legal threats that this data barely contains.</li>
     <li><b>Most work still goes to people</b> (81%). The value is pre-sorting and drafting, not replacing agents.</li>
-    <li><b>Labels are noisy:</b> in a hand check, 15 of 25 errors were label noise or a vague category, only 4 clear model mistakes</li>
+    <li><b>Labels are noisy:</b> in a hand check, 15 of 25 errors were label noise or a vague category, only 4 clear model mistakes. LIME shows why: words like “ổn” and “nói chung” pull a comment into the vague GENERAL label.</li>
     <li><b>Only half the drafts are fully correct</b> (10 of 20, hand check): citing a policy is not the same as stating it right. An agent reads every draft. Names and addresses are not masked.</li>
     <li>One training seed; differences under ~1 point are not established.</li>
   </ul>
-  <div class="src">docs/report.md §9 · runs/phobert_seg_seed42/test_errors.csv · runs/reply_qwen25_7b_v4_seed42/review.csv</div>
+  <div class="src">docs/report.md §9 · runs/phobert_seg_seed42/test_errors.csv · runs/phobert_seg_seed42/lime/summary.json · runs/reply_qwen25_7b_v4_seed42/review.csv</div>
 </section>
 
 <!-- 12 -->
